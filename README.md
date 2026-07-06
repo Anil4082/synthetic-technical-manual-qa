@@ -6,9 +6,9 @@ The dataset contains fictional device families, device types, model identifiers,
 
 ## Dataset Files
 
-- `technical_manual_qa.jsonl` — synthetic troubleshooting QA records, one JSON object per line.
-- `provenance.md` — generation and provenance note.
-- `LICENSE` — Apache License 2.0.
+- `technical_manual_qa.jsonl` - synthetic troubleshooting QA records, one JSON object per line.
+- `provenance.md` - generation and provenance note.
+- `LICENSE` - CC0 1.0 public-domain dedication for the synthetic dataset.
 
 ## Fields
 
@@ -26,16 +26,8 @@ The dataset contains fictional device families, device types, model identifiers,
 
 ## Provenance
 
-All rows are synthetic and generated from controlled templates over fictional devices, components, symptoms, fault codes, operating conditions, and repair procedures.
-
-No SQuAD examples, public benchmark test splits, real proprietary manuals, or external answer databases are used.
-
-## Intended Use
-
-This dataset is intended for NLP question answering, answer generation, span selection, and technical-support retrieval experiments.
-
-A typical task is to read a synthetic service-manual passage and answer a technician question with the short corrective action supported by the passage.
+All rows are synthetic and generated from controlled templates over fictional devices, components, symptoms, fault codes, operating conditions, and repair procedures. No SQuAD examples, public benchmark test splits, real proprietary manuals, or external answer databases are used.
 
 ## License
 
-Apache License 2.0.
+CC0 1.0.
